@@ -2,19 +2,21 @@
 
 ## Business problem
 
-The brief covered residential buyers, tenants, investors and corporate clients across England, Scotland and Wales. The team had nearly four years of activity across about 19 million source records. Veltrix needed a way to identify meaningful differences in customer needs and behaviour, prioritise follow-up, and give sales, lettings and development teams a shared view of demand. The brief also asked the analytical team to explore seasonality and the March 2025 rush ahead of the stamp duty change.
+The project brief covered residential buyers, tenants, investors and corporate clients across England, Scotland and Wales. The team had nearly four years of activity across about 19 million source records. Veltrix needed a way to identify meaningful differences in customer needs and behaviour, prioritise follow-up, and give sales, lettings and development teams a shared view of demand. The project brief also asked the analytical team to explore seasonality and the March 2025 rush ahead of the stamp duty change.
 
 ## My contribution
 
-| Area | Work I contributed |
-|---|---|
-| Data assembly | Helped convert source files for loading, set up PostgreSQL, created the schema and loaded the tables. Contributed to the initial data dictionary. |
-| Quality and cleaning | Wrote and reran checks for keys, nulls, ranges, dates and orphan references. Worked on budget corrections and customer duplicate mapping, including checks for leads, sessions and campaign responses tied to merged IDs. |
-| Customer features | Contributed SQL views for customer-level browsing activity and median viewed prices and rents used in budget imputation. |
-| Segmentation | Helped compare candidate solutions and review differences in business outcomes. Built comparison and behaviour visuals in Power BI. |
-| Reporting | Built the Executive Overview, Segment Deep Dive, Sales Pipeline and Agents, and Payments and Lettings pages. |
+I worked as a Data Analyst on the Team alongside other analysts and data scientists. I helped set up and load PostgreSQL, contributed to the data dictionary, wrote and reran quality checks and worked on budget corrections and duplicate customer mapping. I also contributed SQL views that summarised browsing activity and median viewed prices and rents. These outputs gave the modelling team customer-level inputs to work with. I collaborated with the data scientists on candidate comparison and outcome review, then translated the segment profiles into business-facing reporting and activation materials.
 
-Team A's project plan records shared ownership across data analysts and data scientists. The screenshots are evidence of the four report pages. The project tracker recorded publishing and CRM activation as pending at the time it was updated.
+## Week 3 deliverables
+
+| Workstream | What I completed |
+|---|---|
+| Segment profiling | Built index-versus-average charts and drafted provisional names and descriptions informed by the segment profiles. |
+| Personas, priorities and demand | Wrote persona cards with segment size, value, behaviour, channels and proposed approaches. Proposed P1–P3 tiers using conversion and receipts, and reported demand by region, property type, price band and payment structure. |
+| Power BI | Finalised the semantic model and DAX measures, including segment size, conversion, receipts, median response time, late payment and segment movement. Completed the four dashboard pages and published the report to Power BI Service. |
+| CRM and campaign preparation | Exported customer IDs, segment names and priority tiers for CRM upload. Prepared consent-filtered audience lists by segment for email and selected advertising channels. |
+| Handover and close-out | Added data quality and segment-size drift monitoring using the workflow's 20% threshold. Contributed to the final sponsor presentation, retrospective and summary of project contributions. |
 
 ## From insight to business action
 
@@ -26,6 +28,6 @@ Team A's project plan records shared ownership across data analysts and data sci
 
 ## Rollout and measurement
 
-The brief proposed writing segment and priority fields to the CRM, routing by customer need, and testing tailored outreach against standard treatment for six weeks. Randomise eligible, consented customers within a segment and compare qualified conversion, response time and agent workload. Once live, monitor assignment coverage and segment-size drift monthly. The brief proposed a review when relative segment-size change exceeds 20% and a full retrain every six months.
+The project brief proposed writing segment and priority fields to the CRM, routing by customer need, and testing tailored outreach against standard treatment for six weeks. Randomise eligible, consented customers within a segment and compare qualified conversion, response time and agent workload. Once live, monitor assignment coverage and segment-size drift monthly. The project brief proposed a review when relative segment-size change exceeds 20% and a full retrain every six months.
 
 The 15% agent-time shift and influence on a London new-build launch were outcomes described in the brief. The portfolio evidence supports the analytical findings and proposed actions. It contains no measured rollout outcome or launch decision record.
