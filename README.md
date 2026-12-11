@@ -22,25 +22,25 @@ I worked on the PostgreSQL setup and data quality checks, helped resolve custome
 
 Summarises customer count, lead volume, customer conversion, recorded transactions and collected receipts. The screenshot shows several model candidates together. Select one candidate in the interactive report to interpret its segment rankings.
 
-![Executive Overview with KPI cards and segment rankings](images/executive-overview.webp)
+![Executive Overview with KPI cards and segment rankings](images/customer-executive-overview.png)
 
 ### 2. Segment Deep Dive
 
 Compares sessions, property views, enquiries and recorded viewings against a reference of 100. The page also explores demand by purchase-price band, property region and property type, and shows conversion coverage alongside segment priority.
 
-![Segment Deep Dive with behaviour indices, demand by price and region, and priority tiers](images/segment-deep-dive.webp)
+![Segment Deep Dive with behaviour indices, demand by price and region, and priority tiers](images/segment-deep-dive.png)
 
 ### 3. Sales Pipeline and Agents
 
 Shows lead stages, lead volume by agent and recorded lead conversion. A segment table connects leads to recorded transactions and collected receipts.
 
-![Sales Pipeline and Agents report with lead stages, agent workload and segment outcomes](images/sales-pipeline-agents.webp)
+![Sales Pipeline and Agents report with lead stages, agent workload and segment outcomes](images/sales-pipeline-agents.png)
 
 ### 4. Payments and Lettings
 
 Shows payment status, collected receipts by payment type, transactions by finance type and customer interest by monthly rent band. The report shows a median agreed monthly rent of about £1,510.
 
-![Payments and Lettings report with payment status, rent bands and finance types](images/payments-lettings.webp)
+![Payments and Lettings report with payment status, rent bands and finance types](images/payments-lettings.png)
 
 ## Repository contents
 
