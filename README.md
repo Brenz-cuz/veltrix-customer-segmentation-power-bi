@@ -22,13 +22,13 @@ I worked on the PostgreSQL setup and data quality checks, helped resolve custome
 
 Summarises customer count, lead volume, customer conversion, recorded transactions and collected receipts. The screenshot shows several model candidates together. Select one candidate in the interactive report to interpret its segment rankings.
 
-![Executive Overview with KPI cards and segment rankings](images/customer-executive-overview.png)
+![Executive Overview with KPI cards and segment rankings](customer-executive-overview%20png)
 
 ### 2. Segment Deep Dive
 
 Compares sessions, property views, enquiries and recorded viewings against a reference of 100. The page also explores demand by purchase-price band, property region and property type, and shows conversion coverage alongside segment priority.
 
-![Segment Deep Dive with behaviour indices, demand by price and region, and priority tiers](images/segment-deep-dive.png)
+![Segment Deep Dive with behaviour indices, demand by price and region, and priority tiers](segment-deep-dive%20png)
 
 ### 3. Sales Pipeline and Agents
 
