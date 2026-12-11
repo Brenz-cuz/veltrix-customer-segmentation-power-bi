@@ -8,8 +8,7 @@ I worked on the PostgreSQL setup and data quality checks, helped resolve custome
 **Case study period** · January 2023 to September 2026  
 **Reporting scope** · 101,598 customers in the segmentation dataset, 95,804 leads and 16,665 recorded transactions
 
-[Case study and project scope](docs/case-study.md) · [Methodology and KPI notes](docs/methodology.md) · [Segment profiles](docs/segment-profiles.md) · [Model experiments](docs/model-experiments.md)
-
+[Case study and project scope](case-study.md) · [Methodology and KPI notes](methodology.md) · [Segment profiles](segment-profiles.md) · [Model experiments](model-experiments.md)
 ## What the report shows
 
 - **Portfolio landlords combined strong conversion with high receipts.** In the eight-segment view, portfolio-landlord-led customers showed 34.63% customer conversion, 90.09% conversion outcome coverage and approximately £0.89bn in collected receipts.
@@ -22,25 +21,25 @@ I worked on the PostgreSQL setup and data quality checks, helped resolve custome
 
 Summarises customer count, lead volume, customer conversion, recorded transactions and collected receipts. The screenshot shows several model candidates together. Select one candidate in the interactive report to interpret its segment rankings.
 
-![Executive Overview with KPI cards and segment rankings](customer-executive-overview%20png)
+![Executive Overview with KPI cards and segment rankings](customer-executive-overview.png)
 
 ### 2. Segment Deep Dive
 
 Compares sessions, property views, enquiries and recorded viewings against a reference of 100. The page also explores demand by purchase-price band, property region and property type, and shows conversion coverage alongside segment priority.
 
-![Segment Deep Dive with behaviour indices, demand by price and region, and priority tiers](segment-deep-dive%20png)
+![Segment Deep Dive with behaviour indices, demand by price and region, and priority tiers](segment-deep-dive.png)
 
 ### 3. Sales Pipeline and Agents
 
 Shows lead stages, lead volume by agent and recorded lead conversion. A segment table connects leads to recorded transactions and collected receipts.
 
-![Sales Pipeline and Agents report with lead stages, agent workload and segment outcomes](images/sales-pipeline-agents.png)
+![Sales Pipeline and Agents report with lead stages, agent workload and segment outcomes](sales-pipeline%26agent.png)
 
 ### 4. Payments and Lettings
 
 Shows payment status, collected receipts by payment type, transactions by finance type and customer interest by monthly rent band. The report shows a median agreed monthly rent of about £1,510.
 
-![Payments and Lettings report with payment status, rent bands and finance types]("C:\Users\HP\Downloads\Payment and Lettings.png") 
+![Payments and Lettings report with payment status, rent bands and finance types](payment-lettings.png)
 
 ## Repository contents
 
