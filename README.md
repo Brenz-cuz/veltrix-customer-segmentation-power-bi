@@ -40,7 +40,7 @@ Shows lead stages, lead volume by agent and recorded lead conversion. A segment 
 
 Shows payment status, collected receipts by payment type, transactions by finance type and customer interest by monthly rent band. The report shows a median agreed monthly rent of about £1,510.
 
-![Payments and Lettings report with payment status, rent bands and finance types](images/payments-lettings.png)
+![Payments and Lettings report with payment status, rent bands and finance types]("C:\Users\HP\Downloads\Payment and Lettings.png") 
 
 ## Repository contents
 
