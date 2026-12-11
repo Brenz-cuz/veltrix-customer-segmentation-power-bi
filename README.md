@@ -2,7 +2,11 @@
 
 Veltrix is a UK estate agency and new-homes developer operating across 36 locations. In this case study, leads entered much the same workflow even when customers needed different kinds of support. Team A spent 15 working days bringing together CRM, website, sales, lettings and payments data to explore where segment-based follow-up could help.
 
-I worked on the PostgreSQL setup and data quality checks, helped resolve customer duplicates and budget inconsistencies, contributed to customer feature views and candidate comparison, and built the four-page Power BI report.
+## My role on Team A
+
+I worked as a **Data Analyst in a cross-functional team of data analysts and data scientists**. I helped build the PostgreSQL customer view, checked data quality and contributed SQL features for modelling. I worked with the data scientists to compare clustering candidates, then used the segment evidence to build profiles and reporting for sales, lettings and marketing.
+
+In **Week 3**, I completed the workflow from profiling to handover. I built index-versus-average charts, drafted segment names and persona cards, proposed priority tiers and produced the property demand report. I finalised the Power BI semantic model and DAX measures, completed all four report pages and published to Power BI Service. I prepared the CRM upload and consent-filtered campaign audiences, added data quality and segment-drift checks, and contributed to the final presentation and retrospective.
 
 **Tools** · PostgreSQL, Python, Power Query, Power BI and DAX  
 **Case study period** · January 2023 to September 2026  
