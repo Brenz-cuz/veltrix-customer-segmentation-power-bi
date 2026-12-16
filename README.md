@@ -2,7 +2,7 @@
 
 Veltrix is a UK estate agency and new-homes developer operating across 36 locations. In this case study, leads entered much the same workflow even when customers needed different kinds of support. Team A spent 15 working days bringing together CRM, website, sales, lettings and payments data to explore where segment-based follow-up could help.
 
-## My role on Team A
+## My role
 
 I worked as a **Data Analyst in a cross-functional team of data analysts and data scientists**. I helped build the PostgreSQL customer view, checked data quality and contributed SQL features for modelling. I worked with the data scientists to compare clustering candidates, then used the segment evidence to build profiles and reporting for sales, lettings and marketing.
 
