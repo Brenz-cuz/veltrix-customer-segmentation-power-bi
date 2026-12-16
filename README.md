@@ -25,25 +25,25 @@ In **Week 3**, I completed the workflow from profiling to handover. I built inde
 
 Summarises customer count, lead volume, customer conversion, recorded transactions and total revenue. 
 
-![Executive Overview with KPI cards and segment rankings](customer-executive-overview.png)
+![Executive Overview with KPI cards and segment rankings](customer%20executive%20overview%20dashboard.png)
 
 ### 2. Segment Deep Dive
 
 Compares sessions, property views, enquiries and recorded viewings against a reference of 100. The page also explores demand by purchase-price band, property region and property type, and shows conversion coverage alongside segment priority.
 
-![Segment Deep Dive with behaviour indices, demand by price and region, and priority tiers](segment-deep-dive.png)
+![Segment Deep Dive with behaviour indices, demand by price and region, and priority tiers](segment%20deep-dive%20dashboard.png)
 
 ### 3. Sales Pipeline and Agents
 
 Shows lead stages, lead volume by agent and recorded lead conversion. A segment table connects leads to recorded transactions and total revenue.
 
-![Sales Pipeline and Agents report with lead stages, agent workload and segment outcomes](sales-pipeline%26agent.png)
+![Sales Pipeline and Agents report with lead stages, agent workload and segment outcomes](sales%20pipeline%20&%20agent%20dashboard.png)
 
 ### 4. Payments and Lettings
 
 Shows payment status, total revenue by payment type, transactions by finance type and customer interest by monthly rent band. The report shows a median agreed monthly rent of about £1,510.
 
-![Payments and Lettings report with payment status, rent bands and finance types](payment-lettings.png)
+![Payments and Lettings report with payment status, rent bands and finance types](payment%20lettings%20dashboard.png)
 
 ## Repository contents
 
